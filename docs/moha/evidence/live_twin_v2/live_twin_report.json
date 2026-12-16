@@ -1,0 +1,466 @@
+{
+  "provenance": {
+    "scope": "Run existing team dual-twin checks against the explicitly audited TEM-view clone.\nTraining-only DTMicroscope inputs. No changes to frozen policy, no hardware control.\nThis is an integration smoke test, not a closed-loop damage or safety validation.\n",
+    "temview_commit": "24edba1afa176b804c26f479ba1a11b149ae435e",
+    "temview_status": "M tools/temview-mcp/package-lock.json",
+    "audit_report_sha256": "85a5d71cb4f59d292882d864fab79b4181c83d41c2d4f90f3b23304046d0332d",
+    "temview_lock_sha256": "66f34140bfc9d817dec811a5baade1b6f05fda259bbf9a2fa822799feddaa410",
+    "team_commit": "d293f935a253ee201df5e2a5620c114f8a9b0035",
+    "coupled_twin_sha256": "a085b982a62aa08c6ea54abd246e5f4d13618e6071e7f05997712cb8d7bd2d2d",
+    "physics_sha256": "d4f5ed3dd6e05416ba3bd8a08374544d3249172b17cd33259d603bc187387120",
+    "started_utc": "2026-12-16T09:32:05.991904+00:00"
+  },
+  "xyz": {
+    "path": "C:\\Users\\othma\\Mick-Hack-26\\results\\moha_validation\\live_twin_v2\\sei_mosaic.xyz",
+    "total_atoms": 920,
+    "element_counts": {
+      "Li": 405,
+      "F": 175,
+      "O": 198,
+      "C": 133,
+      "S": 7,
+      "N": 2
+    }
+  },
+  "temview_physics": {
+    "mode": "live_temview_mcp_unmodified",
+    "tools_count": 10,
+    "mof_cryo_ln2_footprint_nominal": {
+      "scan_dose_e_a2": 1.278,
+      "Dc_mof_e_a2": 28.22,
+      "dose_over_critical_mof": 0.0453,
+      "probe_current_pA": 1,
+      "plan": {
+        "kind": "scan",
+        "scan": 32,
+        "bits": 16,
+        "dwell_us": 200,
+        "flyback_us": 100,
+        "detectors": 1,
+        "current_pA": 1
+      },
+      "acquire_s": 0.208
+    },
+    "mof_cryo_ln2_footprint_10pct_dwell": {
+      "scan_dose_e_a2": 0.1278,
+      "Dc_mof_e_a2": 28.22,
+      "dose_over_critical_mof": 0.00453,
+      "probe_current_pA": 1,
+      "plan": {
+        "kind": "scan",
+        "scan": 32,
+        "bits": 16,
+        "dwell_us": 20,
+        "flyback_us": 100,
+        "detectors": 1,
+        "current_pA": 1
+      },
+      "acquire_s": 0.02368
+    },
+    "sei_mosaic_xyz_stem": {
+      "specimen": "Your structure: sei_mosaic.xyz (920 atoms)",
+      "temperature_K": 96.3,
+      "arrays": {
+        "image": [
+          224,
+          224
+        ],
+        "probe": [
+          128,
+          128
+        ]
+      },
+      "file": "C:\\Users\\othma\\Mick-Hack-26\\results\\moha_validation\\live_twin_v2\\temview_sei_mosaic_stem.npz"
+    },
+    "sei_mosaic_xyz_eels": {
+      "specimen": "Your structure: sei_mosaic.xyz (920 atoms)",
+      "temperature_K": 96.3,
+      "arrays": {
+        "spectrum": [
+          2048
+        ],
+        "map": [
+          128,
+          128
+        ]
+      },
+      "analysis": {
+        "analysis": "identify_edges",
+        "emskills": {
+          "skill": "eels-edge-id",
+          "tool": "identify_edges",
+          "in_registry": true
+        },
+        "mode": "eels",
+        "specimen": "Your structure: sei_mosaic.xyz (920 atoms)",
+        "summary": "No edges in 262\u2013774 eV (checked O K, Ti L\u2083,\u2082, Ti L\u2083,\u2082 (Ti\u00b3\u207a), N K, Fe L\u2083,\u2082, Ag M\u2084,\u2085, Cs M\u2085,\u2084)",
+        "result": {
+          "edges": [],
+          "window_eV": [
+            262,
+            774
+          ]
+        },
+        "truth": {
+          "elements": [
+            "Li",
+            "F",
+            "O",
+            "C",
+            "S",
+            "N"
+          ]
+        }
+      },
+      "file": "C:\\Users\\othma\\Mick-Hack-26\\results\\moha_validation\\live_twin_v2\\temview_sei_mosaic_eels.npz"
+    },
+    "multiphase_sei_calibration": {
+      "at_20_e_a2": {
+        "kV": 200.0,
+        "temperature_K": 96.3,
+        "dose_e_per_a2": 20.0,
+        "critical_dose_by_phase_e_per_a2": {
+          "organic": 28.2143,
+          "li2co3": 82.2917,
+          "li2o": 423.2143,
+          "lif": 940.4763
+        },
+        "dose_over_critical_by_phase": {
+          "organic": 0.7089,
+          "li2co3": 0.243,
+          "li2o": 0.0473,
+          "lif": 0.0213
+        },
+        "damage_fraction_by_phase": {
+          "organic": 0.5078,
+          "li2co3": 0.2158,
+          "li2o": 0.0462,
+          "lif": 0.021
+        },
+        "limiting_phase": "organic",
+        "limiting_dose_over_critical": 0.7089,
+        "subcritical_organic": true
+      },
+      "at_nominal_scan_dose": {
+        "kV": 200.0,
+        "temperature_K": 96.3,
+        "dose_e_per_a2": 1.278,
+        "critical_dose_by_phase_e_per_a2": {
+          "organic": 28.2143,
+          "li2co3": 82.2917,
+          "li2o": 423.2143,
+          "lif": 940.4763
+        },
+        "dose_over_critical_by_phase": {
+          "organic": 0.0453,
+          "li2co3": 0.0155,
+          "li2o": 0.003,
+          "lif": 0.0014
+        },
+        "damage_fraction_by_phase": {
+          "organic": 0.0443,
+          "li2co3": 0.0154,
+          "li2o": 0.003,
+          "lif": 0.0014
+        },
+        "limiting_phase": "organic",
+        "limiting_dose_over_critical": 0.0453,
+        "subcritical_organic": true
+      },
+      "at_10pct_dwell_scan_dose": {
+        "kV": 200.0,
+        "temperature_K": 96.3,
+        "dose_e_per_a2": 0.1278,
+        "critical_dose_by_phase_e_per_a2": {
+          "organic": 28.2143,
+          "li2co3": 82.2917,
+          "li2o": 423.2143,
+          "lif": 940.4763
+        },
+        "dose_over_critical_by_phase": {
+          "organic": 0.0045,
+          "li2co3": 0.0016,
+          "li2o": 0.0003,
+          "lif": 0.0001
+        },
+        "damage_fraction_by_phase": {
+          "organic": 0.0045,
+          "li2co3": 0.0016,
+          "li2o": 0.0003,
+          "lif": 0.0001
+        },
+        "limiting_phase": "organic",
+        "limiting_dose_over_critical": 0.0045,
+        "subcritical_organic": true
+      }
+    },
+    "dual_dose_regimes_100nm_32x32_1pA": {
+      "full_raster": {
+        "current_pA": 1.0,
+        "dwell_us": 200.0,
+        "pixel_step_a": 31.25,
+        "probe_fwhm_a": 2.0,
+        "sampled_fraction": 1.0,
+        "dwell_fraction": 1.0,
+        "scan_averaged_dose_e_per_a2": 1.2783,
+        "local_probe_dose_e_per_a2": 397.3468,
+        "electrons_per_sampled_pixel": 1248.3
+      },
+      "sparse_10pct_pixels": {
+        "current_pA": 1.0,
+        "dwell_us": 200.0,
+        "pixel_step_a": 31.25,
+        "probe_fwhm_a": 2.0,
+        "sampled_fraction": 0.1,
+        "dwell_fraction": 1.0,
+        "scan_averaged_dose_e_per_a2": 0.1278,
+        "local_probe_dose_e_per_a2": 397.3468,
+        "electrons_per_sampled_pixel": 1248.3
+      },
+      "low_dwell_10pct": {
+        "current_pA": 1.0,
+        "dwell_us": 200.0,
+        "pixel_step_a": 31.25,
+        "probe_fwhm_a": 2.0,
+        "sampled_fraction": 1.0,
+        "dwell_fraction": 0.1,
+        "scan_averaged_dose_e_per_a2": 0.1278,
+        "local_probe_dose_e_per_a2": 39.7347,
+        "electrons_per_sampled_pixel": 124.83
+      }
+    }
+  },
+  "npz_artifacts": {
+    "temview_sei_mosaic_stem.npz": {
+      "sha256": "005bd6f765c82ce32fb4c21515a1fcd1f20a50c8960964f1d709b2fcd50d7378",
+      "arrays": {
+        "image": {
+          "shape": [
+            224,
+            224
+          ],
+          "dtype": "float32",
+          "size": 50176,
+          "finite": true
+        },
+        "probe": {
+          "shape": [
+            128,
+            128
+          ],
+          "dtype": "float32",
+          "size": 16384,
+          "finite": true
+        }
+      },
+      "metadata_members": {
+        "metadata.json": {
+          "size_bytes": 5416,
+          "sha256": "36baaff9ce1835afcfd0d1ae83ae68ec8cf5088ab6aed730a85686b4bdf3e728"
+        }
+      }
+    },
+    "temview_sei_mosaic_eels.npz": {
+      "sha256": "da6e3987055591d7fb9430952cb14c70a7f9c78974441da7fb499462344e5529",
+      "arrays": {
+        "spectrum": {
+          "shape": [
+            2048
+          ],
+          "dtype": "float32",
+          "size": 2048,
+          "finite": true
+        },
+        "map": {
+          "shape": [
+            128,
+            128
+          ],
+          "dtype": "float32",
+          "size": 16384,
+          "finite": true
+        }
+      },
+      "metadata_members": {
+        "metadata.json": {
+          "size_bytes": 6273,
+          "sha256": "d9e181354c23526443f42feca89ab696894b6a3d4bad7700d66dde686d064f76"
+        }
+      }
+    }
+  },
+  "footprint_low_to_nominal_ratio": 0.09999999999999999,
+  "footprint_ratio_matches_nominal_0p1": true,
+  "warning": "The upstream helper passes an explicit dose and a scan plan. A ratio mismatch must be interpreted from tool semantics, not treated as a measured damage result. Some team helper fields have defaults; inspect raw model provenance before any physical claim.",
+  "dtmicroscope_empirical": {
+    "server_path": "C:\\Users\\othma\\Mick-Hack-26\\mcp\\dtmicroscope-mcp\\server.py",
+    "datasets": {
+      "id945": {
+        "file": "id945_cryo_1M_LiTFSI_damage_30nm_EELS_HL.dm4",
+        "shape": [
+          24,
+          32,
+          2048
+        ],
+        "energy_range": [
+          234.0,
+          745.75
+        ],
+        "gain_adu_per_e": 1.995124,
+        "gain_method": "pre_edge_var_over_mean(<270eV)",
+        "probe_pixel": [
+          16,
+          12
+        ],
+        "downsampling_bias_128bin_vs_native": {
+          "C_K": {
+            "downsampled_step_ev": 4.0,
+            "native_step_ev": 0.25,
+            "peak_shift_ev": -1.25,
+            "centroid_shift_ev": 2.459,
+            "jump_ratio_downsampled": 0.8242,
+            "jump_ratio_native": 0.861
+          },
+          "O_K": {
+            "downsampled_step_ev": 4.0,
+            "native_step_ev": 0.25,
+            "peak_shift_ev": 1.5,
+            "centroid_shift_ev": -1.514,
+            "jump_ratio_downsampled": 1.143,
+            "jump_ratio_native": 1.2336
+          },
+          "F_K": {
+            "downsampled_step_ev": 4.0,
+            "native_step_ev": 0.25,
+            "peak_shift_ev": -2.75,
+            "centroid_shift_ev": 0.975,
+            "jump_ratio_downsampled": 1.062,
+            "jump_ratio_native": 1.1043
+          }
+        },
+        "dwell_thinning_sweep": {
+          "dwell_1.0": {
+            "C_K": {
+              "jump_ratio": 0.861,
+              "net_counts": 13581.84,
+              "peak_energy_ev": 291.5,
+              "centroid_energy_ev": 297.538,
+              "channel_spacing_ev": 0.25,
+              "raw_channels": 281,
+              "downsampled": false
+            },
+            "O_K": {
+              "jump_ratio": 1.2336,
+              "net_counts": 64541.47,
+              "peak_energy_ev": 538.5,
+              "centroid_energy_ev": 545.82,
+              "channel_spacing_ev": 0.25,
+              "raw_channels": 281,
+              "downsampled": false
+            },
+            "F_K": {
+              "jump_ratio": 1.1043,
+              "net_counts": 29668.08,
+              "peak_energy_ev": 700.0,
+              "centroid_energy_ev": 703.239,
+              "channel_spacing_ev": 0.25,
+              "raw_channels": 281,
+              "downsampled": false
+            }
+          },
+          "dwell_0.4": {
+            "C_K": {
+              "jump_ratio": 0.8949,
+              "net_counts": 7117.51,
+              "peak_energy_ev": 291.25,
+              "centroid_energy_ev": 297.892,
+              "channel_spacing_ev": 0.25,
+              "raw_channels": 281,
+              "downsampled": false
+            },
+            "O_K": {
+              "jump_ratio": 1.2665,
+              "net_counts": 25875.57,
+              "peak_energy_ev": 538.5,
+              "centroid_energy_ev": 545.628,
+              "channel_spacing_ev": 0.25,
+              "raw_channels": 281,
+              "downsampled": false
+            },
+            "F_K": {
+              "jump_ratio": 1.1676,
+              "net_counts": 11888.34,
+              "peak_energy_ev": 696.25,
+              "centroid_energy_ev": 703.143,
+              "channel_spacing_ev": 0.25,
+              "raw_channels": 281,
+              "downsampled": false
+            }
+          },
+          "dwell_0.1": {
+            "C_K": {
+              "jump_ratio": 0.8895,
+              "net_counts": 2664.07,
+              "peak_energy_ev": 294.0,
+              "centroid_energy_ev": 299.135,
+              "channel_spacing_ev": 0.25,
+              "raw_channels": 281,
+              "downsampled": false
+            },
+            "O_K": {
+              "jump_ratio": 1.4934,
+              "net_counts": 6038.01,
+              "peak_energy_ev": 538.25,
+              "centroid_energy_ev": 545.383,
+              "channel_spacing_ev": 0.25,
+              "raw_channels": 281,
+              "downsampled": false
+            },
+            "F_K": {
+              "jump_ratio": 1.2625,
+              "net_counts": 3802.58,
+              "peak_energy_ev": 695.25,
+              "centroid_energy_ev": 703.063,
+              "channel_spacing_ev": 0.25,
+              "raw_channels": 281,
+              "downsampled": false
+            }
+          }
+        }
+      }
+    },
+    "synthetic_multiphase_sei": {
+      "npz_15_e_a2": "C:\\Users\\othma\\Mick-Hack-26\\results\\moha_validation\\live_twin_v2\\synthetic_sei_15e.npz",
+      "npz_60_e_a2": "C:\\Users\\othma\\Mick-Hack-26\\results\\moha_validation\\live_twin_v2\\synthetic_sei_60e.npz",
+      "organic_shell_radiolysis_check": {
+        "dose_15_e_a2": {
+          "gain_adu_per_e": 2.023523,
+          "C_K": {
+            "jump_ratio": 1.2919,
+            "net_counts": 5850.4,
+            "peak_energy_ev": 290.5,
+            "centroid_energy_ev": 298.179,
+            "channel_spacing_ev": 0.5
+          }
+        },
+        "dose_60_e_a2": {
+          "gain_adu_per_e": 2.026733,
+          "C_K": {
+            "jump_ratio": 1.2822,
+            "net_counts": 7377.65,
+            "peak_energy_ev": 291.5,
+            "centroid_energy_ev": 298.77,
+            "channel_spacing_ev": 0.5
+          }
+        }
+      },
+      "sparse_15pct_reconstruction": {
+        "samples_used": 121,
+        "dose_reduction_factor": 8.46,
+        "map_nrmse": 0.040854,
+        "map_pearson_r": 0.995062
+      }
+    }
+  },
+  "finished_utc": "2026-12-16T09:32:16.145020+00:00"
+}

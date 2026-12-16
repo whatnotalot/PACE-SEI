@@ -1,0 +1,25 @@
+{
+  "scope": "Training-only live DTMicroscope replay of frozen dense/PCA8 policy.\nOne additional integration seed; not a new reserved evaluation. Uses reference-derived\nsimulator gain and an explicitly hypothetical nonoverlapping local-dose scenario.\nTEM-view footprint scenario is evaluated separately and rejected before acquisition.\nNo hardware control, dynamic material damage, cloud calls or team source changes.\n",
+  "freeze_sha256": "534ce2f190f774c689bf36f4aacd36a5b7e0bf1612f97fa0d8e79ad4f84f0b99",
+  "dataset_sha256": "c452ad0cada1948749a5b23cd38a4cf43721f4ed96e12af459787646692847bd",
+  "seed": 42,
+  "seed_method": "one integer generated from SeedSequence([42,y,x]); matched independent local replay, not identical RNG streams to frozen trials",
+  "temview_scenario": {
+    "full_local_dose": 397.3468,
+    "dwell_fraction": 0.10026041666666667,
+    "local_ratio": 1.411984551421324,
+    "max_ratio": 0.9,
+    "permitted": false,
+    "max_dwell_fraction": 0.0639060639219946
+  },
+  "hypothetical_replay_scenario": {
+    "full_local_dose": 100.0,
+    "dwell_fraction": 0.10026041666666667,
+    "local_ratio": 0.35535319560175754,
+    "max_ratio": 0.9,
+    "permitted": true,
+    "max_dwell_fraction": 0.2539287
+  },
+  "effective_budget": 77,
+  "dwell_fraction": 0.10026041666666667
+}

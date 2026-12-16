@@ -1,0 +1,69 @@
+{
+  "scope": "static replay; equal dwell units; feasibility separate, hypothetical 100 e-/A2 full dwell, 200kV, 96.3K, ratio cap .9; not hardware safety",
+  "sources": [
+    {
+      "dataset": "936",
+      "sha256": "d8c5d23775397697be6a803c0924db3532090ba7ba105b0acfecf75802868942",
+      "shape": [
+        25,
+        18,
+        2048
+      ],
+      "gain": 1.9556873193047144,
+      "energy_range": [
+        274.00000408291817,
+        376.350005608052
+      ]
+    },
+    {
+      "dataset": "945",
+      "sha256": "c452ad0cada1948749a5b23cd38a4cf43721f4ed96e12af459787646692847bd",
+      "shape": [
+        24,
+        32,
+        2048
+      ],
+      "gain": 1.995124306823267,
+      "energy_range": [
+        234.0,
+        745.75
+      ]
+    },
+    {
+      "dataset": "964",
+      "sha256": "8ef6f74834afec04b131dbfc3da0f685d9596b78e5a488b78d5995338e381464",
+      "shape": [
+        46,
+        44,
+        2048
+      ],
+      "gain": 1.9665558824774674,
+      "energy_range": [
+        234.0,
+        745.75
+      ]
+    }
+  ],
+  "coverages": [
+    0.1,
+    0.25,
+    0.4,
+    0.5,
+    1.0
+  ],
+  "seeds": [
+    3,
+    7,
+    42,
+    101,
+    2026
+  ],
+  "pca_rank": 8,
+  "ranking_rule": "feasible across all sessions first; then mean session relative full cube L2; other metrics reported separately",
+  "code_hashes": {
+    "moha_training_finalize.py": "d3c22a8d0882dc28975a2534f5ebfa52ef8f38b1bffbe485613ab2a608bd2dbb",
+    "moha_adaptive_dwell.py": "ea938a58de4153d57031cb6a3df430284c87d7354206ebf1d7d73330d229ec69",
+    "moha_equal_dose.py": "b6542bd4ad87b50654003135590f3bacc1af5b2a6014c39ce2e02a7403e69762",
+    "benchmark_active_eels.py": "758ba1b33b38dbf8f1d1f08c8bc4f7c3a5ee2190d20f89444d5aa04f6a946be6"
+  }
+}

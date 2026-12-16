@@ -1,0 +1,51 @@
+{
+  "scope": "Training-only DTMicroscope native spectral parity and dose bookkeeping audit.\nDoes not start TEM-view, load held-out files, alter team sources, or call cloud APIs.\nRuns on the team's Windows virtualenv. Full integration tests require real local files.\n",
+  "server_sha256": "f29c9e5681a7a46846680e8bbe4f5aaec94d2a52781019e790f7e14f820a7d0a",
+  "datasets": [
+    {
+      "id": 936,
+      "sha256": "d8c5d23775397697be6a803c0924db3532090ba7ba105b0acfecf75802868942",
+      "shape": [
+        25,
+        18,
+        2048
+      ],
+      "gain": 1.955687,
+      "points_tested": 5,
+      "max_native_abs_delta": 5.000000555810402e-07,
+      "max_thinned_abs_delta": 4.998793485810893e-07,
+      "cache_no_double_charge": true,
+      "budget_rejection": true
+    },
+    {
+      "id": 945,
+      "sha256": "c452ad0cada1948749a5b23cd38a4cf43721f4ed96e12af459787646692847bd",
+      "shape": [
+        24,
+        32,
+        2048
+      ],
+      "gain": 1.995124,
+      "points_tested": 5,
+      "max_native_abs_delta": 5.000001692678779e-07,
+      "max_thinned_abs_delta": 4.99731413583504e-07,
+      "cache_no_double_charge": true,
+      "budget_rejection": true
+    },
+    {
+      "id": 964,
+      "sha256": "8ef6f74834afec04b131dbfc3da0f685d9596b78e5a488b78d5995338e381464",
+      "shape": [
+        46,
+        44,
+        2048
+      ],
+      "gain": 1.966556,
+      "points_tested": 5,
+      "max_native_abs_delta": 0.0,
+      "max_thinned_abs_delta": 4.998248606113975e-07,
+      "cache_no_double_charge": true,
+      "budget_rejection": true
+    }
+  ]
+}

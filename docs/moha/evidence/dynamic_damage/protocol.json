@@ -1,0 +1,38 @@
+{
+  "scope": "PACE-SEI synthetic dynamic dose validation. No real or held-out files read.\nModel extension: analytic exposure-integrated spectra, based on the phase terms\nin src/sei_physics.py. Independent, non-overlapping disk probes; not calibrated\nhardware safety, not an experimental damage prediction, not TEM-view parity.\n",
+  "budget": 102,
+  "pixels": 1024,
+  "temperature_K": 96.3,
+  "kv": 200,
+  "dc_by_phase": {
+    "organic": 28.2143,
+    "li2co3": 82.2917,
+    "li2o": 423.2143,
+    "lif": 940.4763
+  },
+  "max_ratio": 0.9,
+  "seeds": [
+    3,
+    7,
+    42,
+    101,
+    2026
+  ],
+  "scenarios": [
+    20.0,
+    100.0,
+    300.0
+  ],
+  "count_scales": [
+    1.0,
+    100.0
+  ],
+  "checks": [
+    "zero-dose equality",
+    "split-exposure integral consistency",
+    "monotonic dose response",
+    "cumulative revisit rejection without ledger mutation"
+  ],
+  "physics_sha256": "d4f5ed3dd6e05416ba3bd8a08374544d3249172b17cd33259d603bc187387120",
+  "note": "Poisson plus 3-electron read noise; synthetic expected electrons chosen by scenario count scale, no physical dose/count calibration. One visit per point in benchmark. No scan overhead, probe overlap, or diffusion. PCA fit only observed spectra. No held-out files accessed."
+}

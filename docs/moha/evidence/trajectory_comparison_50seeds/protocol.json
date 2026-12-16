@@ -1,0 +1,114 @@
+{
+  "scope": "Independent nine-strategy equal-dwell comparison for PACE-SEI.\nTraining only. Static EELS replay, not microscope trajectory hardware simulation.\nThese are explicitly defined proxies, NOT verified reproductions of teammates' code.\nPreserves the frozen evaluation, source files, and existing experiment directories.\n",
+  "definitions": {
+    "Low-Dwell Raster": "All pixels in row-major raster order, identical dwell.",
+    "Variable-Dwell Event": "Uniform pilot (10% of locations) at mean dwell, observed-only edge-noise risk (intensity fallback), bounded allocation to other pixels, pilot then raster. Not hardware event detection.",
+    "Interlaced Leapfrog": "Same sample set as Uniform Grid, alternate first and last remaining raster-ordered point. Order-only control; identical static measurements and reconstruction expected.",
+    "Uniform Grid": "Team baseline uniform grid with corners, raster-ordered.",
+    "Poisson-Disk (Blue)": "Random greedy minimum-separation acceptance on pixel grid; relax radius by 0.9 until exact count. Discrete proxy, not continuous Poisson process.",
+    "GP-UCB Adaptive": "Mat\u00e9rn-3/2, length 3 px, normalized integrated intensity, fixed observation variance .02, initial 9 grid points, sequential mean + 2 posterior SD. Only acquired points observed.",
+    "Random Sub-Sample": "Team corner-anchored random baseline, seeded.",
+    "Archimedes Spiral": "Normalized elliptical Archimedean spiral, 0.75*sqrt(k) turns, quantized to grid, equally indexed unique first-visit positions.",
+    "Lissajous Curve": "Normalized Lissajous 7:9, phase pi/2, quantized grid, equally indexed unique first-visit positions."
+  },
+  "seed_list": [
+    3,
+    7,
+    42,
+    101,
+    2026,
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020,
+    1021,
+    1022,
+    1023,
+    1024,
+    1025,
+    1026,
+    1027,
+    1028,
+    1029,
+    1030,
+    1031,
+    1032,
+    1033,
+    1034,
+    1035,
+    1036,
+    1037,
+    1038,
+    1039,
+    1040,
+    1041,
+    1042,
+    1043,
+    1044
+  ],
+  "sources": [
+    {
+      "id": "936",
+      "sha256": "d8c5d23775397697be6a803c0924db3532090ba7ba105b0acfecf75802868942",
+      "gain": 1.9556873193047144,
+      "shape": [
+        25,
+        18,
+        2048
+      ]
+    },
+    {
+      "id": "945",
+      "sha256": "c452ad0cada1948749a5b23cd38a4cf43721f4ed96e12af459787646692847bd",
+      "gain": 1.995124306823267,
+      "shape": [
+        24,
+        32,
+        2048
+      ]
+    },
+    {
+      "id": "964",
+      "sha256": "8ef6f74834afec04b131dbfc3da0f685d9596b78e5a488b78d5995338e381464",
+      "gain": 1.9665558824774674,
+      "shape": [
+        46,
+        44,
+        2048
+      ]
+    }
+  ],
+  "budget": "round(0.1*N) nominal dwell units; sparse full dwell; dense normalized; pilot included in budget",
+  "calibration": "Full-reference gain scalar used solely for simulator calibration. No free survey or full reference used in selection.",
+  "physics": "Static replay including infeasible comparator plans; 200 kV, 96.3 K, assumed nonoverlapping disk, ratios separate from hardware safety. Path lengths only in pixels; no flyback/time/damage modeled.",
+  "seeds_note": "Fixed masks/full dwell can give repeated identical acquisitions; not independent specimens.",
+  "python": "3.11.9",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "sklearn": "1.9.1",
+  "code_hashes": {
+    "moha_trajectory_comparison.py": "79efcaa9eb100928ea879c39bdc13636eb0eabf46adb290fdb8867f27d4884ea",
+    "moha_adaptive_dwell.py": "ea938a58de4153d57031cb6a3df430284c87d7354206ebf1d7d73330d229ec69",
+    "moha_equal_dose.py": "b6542bd4ad87b50654003135590f3bacc1af5b2a6014c39ce2e02a7403e69762",
+    "moha_training_finalize.py": "d3c22a8d0882dc28975a2534f5ebfa52ef8f38b1bffbe485613ab2a608bd2dbb",
+    "benchmark_active_eels.py": "758ba1b33b38dbf8f1d1f08c8bc4f7c3a5ee2190d20f89444d5aa04f6a946be6",
+    "sei_physics.py": "d4f5ed3dd6e05416ba3bd8a08374544d3249172b17cd33259d603bc187387120"
+  }
+}

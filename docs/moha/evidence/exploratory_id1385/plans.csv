@@ -1,0 +1,6 @@
+dataset,target_coverage,actual_coverage,samples,dwell,effective_dwell_units,assumed_full_local_dose,modeled_max_ratio,feasible_under_scenario
+1385,0.1,0.1,160,1.0,160,100.0,3.5443020028850616,False
+1385,0.25,0.25,400,0.4,160,100.0,1.4177208011540248,False
+1385,0.4,0.4,640,0.25,160,100.0,0.8860755007212654,True
+1385,0.5,0.5,800,0.2,160,100.0,0.7088604005770124,True
+1385,1.0,1.0,1600,0.1,160,100.0,0.3544302002885062,True

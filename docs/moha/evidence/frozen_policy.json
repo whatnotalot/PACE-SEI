@@ -1,0 +1,128 @@
+{
+  "frozen_utc": "2026-12-16T09:24:07.478897+00:00",
+  "scope": "static replay, not physical safety; gain calibrated from each full reference as simulator parameter; recorded spectrum is not pristine zero-dose truth",
+  "primary": {
+    "coverage": 1.0,
+    "reconstruction": "PCA8",
+    "all_feasible": true,
+    "mean_cube_l2": 0.05221633978704059
+  },
+  "training_ranking": [
+    {
+      "coverage": 1.0,
+      "reconstruction": "PCA8",
+      "all_feasible": true,
+      "mean_cube_l2": 0.05221633978704059
+    },
+    {
+      "coverage": 1.0,
+      "reconstruction": "raw",
+      "all_feasible": true,
+      "mean_cube_l2": 0.08690018100946244
+    },
+    {
+      "coverage": 0.5,
+      "reconstruction": "PCA8",
+      "all_feasible": true,
+      "mean_cube_l2": 0.14720223147317396
+    },
+    {
+      "coverage": 0.5,
+      "reconstruction": "raw",
+      "all_feasible": true,
+      "mean_cube_l2": 0.15311828211968262
+    },
+    {
+      "coverage": 0.4,
+      "reconstruction": "PCA8",
+      "all_feasible": true,
+      "mean_cube_l2": 0.17354029671451854
+    },
+    {
+      "coverage": 0.4,
+      "reconstruction": "raw",
+      "all_feasible": true,
+      "mean_cube_l2": 0.17766634422992963
+    },
+    {
+      "coverage": 0.25,
+      "reconstruction": "PCA8",
+      "all_feasible": false,
+      "mean_cube_l2": 0.1917961441778957
+    },
+    {
+      "coverage": 0.25,
+      "reconstruction": "raw",
+      "all_feasible": false,
+      "mean_cube_l2": 0.1943855184108462
+    },
+    {
+      "coverage": 0.1,
+      "reconstruction": "PCA8",
+      "all_feasible": false,
+      "mean_cube_l2": 0.22938653444766274
+    },
+    {
+      "coverage": 0.1,
+      "reconstruction": "raw",
+      "all_feasible": false,
+      "mean_cube_l2": 0.2308793255301831
+    }
+  ],
+  "seeds": [
+    3,
+    7,
+    42,
+    101,
+    2026
+  ],
+  "coverages": [
+    0.1,
+    0.25,
+    0.4,
+    0.5,
+    1.0
+  ],
+  "methods": [
+    "raw",
+    "PCA8"
+  ],
+  "nominal_budget_fraction": 0.1,
+  "pca_rank": 8,
+  "scenario": {
+    "full_local_dose": 100,
+    "kV": 200,
+    "temperature_K": 96.3,
+    "max_ratio": 0.9,
+    "assumed_nonoverlapping_disk": true
+  },
+  "primary_metric": "relative full-cube L2; equal session weighting during development",
+  "secondary_metrics": "all original metrics; no missing-edge imputation; local oxygen feature window exploratory",
+  "reserved_roles": {
+    "1422": "reserved in reported personal development; team-wide prior access unknown",
+    "1385": "exploratory replication; previously reported by team"
+  },
+  "training_hashes": {
+    "protocol.json": "fdd4b3bd65409777b84d49c7804dafd332629c83a1a8a25904b5962da8b9dc80",
+    "summary.csv": "1b4f0644893c9cfb432016ff84a7537ed6b020e736d69abe3b3520cf7624b58c",
+    "trials.csv": "830bd23e9da63e85869d6421a8c148ebfccbe16bcb69ad4b76a1aee1f827bbcb",
+    "plans.csv": "a87bd3d9475681cccaab3258b2c01b618566b463f2a319d08e0a0a3d0ebbf5b9",
+    "training_ranking.csv": "e23fabe9fa977ded4fe53c7d6c2b08a9b282194548044c0649e5c484df1e947b"
+  },
+  "code_hashes": {
+    "scripts/moha_frozen_evaluation.py": "ff0bca428a946326e48ceb5d0fcc4909e6349551182f4400dc88cf0e09d763cd",
+    "scripts/moha_training_finalize.py": "d3c22a8d0882dc28975a2534f5ebfa52ef8f38b1bffbe485613ab2a608bd2dbb",
+    "scripts/moha_adaptive_dwell.py": "ea938a58de4153d57031cb6a3df430284c87d7354206ebf1d7d73330d229ec69",
+    "scripts/moha_equal_dose.py": "b6542bd4ad87b50654003135590f3bacc1af5b2a6014c39ce2e02a7403e69762",
+    "scripts/moha_spectral_dose_audit.py": "6b1a75c24579e0ac8685c9a6ea4d85baa9b4f416c2f4fc2f03dbb44ecd9a3ae0",
+    "scripts/benchmark_active_eels.py": "758ba1b33b38dbf8f1d1f08c8bc4f7c3a5ee2190d20f89444d5aa04f6a946be6",
+    "src/sei_physics.py": "d4f5ed3dd6e05416ba3bd8a08374544d3249172b17cd33259d603bc187387120"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "rosettasciio": "0.16.0"
+  }
+}
