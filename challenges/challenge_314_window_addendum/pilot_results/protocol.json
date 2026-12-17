@@ -1,0 +1,51 @@
+{
+  "scope": "mock or recorded backgrounds with injected perturbations, not physical novelty labels",
+  "mode": "mock",
+  "seeds": [
+    1400,
+    1401,
+    1402,
+    1403,
+    1404,
+    1405,
+    1406,
+    1407,
+    1408,
+    1409
+  ],
+  "noise": [
+    0.03,
+    0.08,
+    0.16
+  ],
+  "scenarios": [
+    "narrow",
+    "broad",
+    "ambiguous"
+  ],
+  "arms": [
+    "qc_active",
+    "qc_window"
+  ],
+  "scout": 128,
+  "repeat": 48,
+  "reference": 128,
+  "cal_blocks": "up to 4x128 disjoint positions",
+  "threshold_target_fpr": 0.02,
+  "calls": {
+    "smooth_mock": 48320,
+    "hysteresis_mock": 48320
+  },
+  "metadata": {},
+  "source_sha256": {
+    "calibrated_qc.py": "0355a65a69e870305aba23be43e0c3dd7060384e56b2bce5d42f4c842e2d7e35",
+    "compare_window.py": "cd1438ff8a54a5b613801988422762bb525c630d2a4140ddb73f08883bff7602",
+    "mexpsimu_replay.py": "cbf2a54f4b45bfd8f2eed68d0b461193757e9e7bfb4622f91c0285a12f42ced2",
+    "novelty_qc.py": "8b88c487a8acbe984ee88ef24def4342142575c5cca8cd9d14244a001ceaf3a2",
+    "qc_v2.py": "e26eb47eae6d440aa3b898a7a6e99181a4a4f1c42ca7127a0883de6c138abb1c",
+    "spatial_qc.py": "b4bd9d703c5ba03233c46b36235bb34064617a0d6fce20ba4dc417cf77208f60",
+    "validate_spatial.py": "86435a6529a5c050f036ed7d82a145718c3958d1400c2ee86ca3319a5460cfdc",
+    "window_qc.py": "bfdadb80022203d20fddc281ed7a68a5208e5024dbf6a6f7223f45ec381c611a"
+  },
+  "seconds": 12.147730827331543
+}
