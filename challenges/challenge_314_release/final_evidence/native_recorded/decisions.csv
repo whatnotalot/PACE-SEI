@@ -1,0 +1,129 @@
+position,row,col,state,reason,pair_score,requested_action
+866,13,21,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.05446752004098579,none
+791,12,11,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.06567053730901273,none
+2594,39,59,unconfirmed,no repeat acquired,,none
+2932,45,7,unconfirmed,no repeat acquired,,none
+1720,26,30,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.05628853341141975,none
+1282,19,47,unconfirmed,no repeat acquired,,none
+1967,30,17,unconfirmed,no repeat acquired,,none
+641,9,56,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.028245537847701268,none
+147,2,17,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.025681764955441118,none
+2859,43,64,unconfirmed,no repeat acquired,,none
+2900,44,40,unconfirmed,no repeat acquired,,none
+1050,16,10,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.04729775405884812,none
+3149,48,29,unconfirmed,no repeat acquired,,none
+3683,56,43,unconfirmed,no repeat acquired,,none
+3703,56,63,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.06296167008703285,none
+3240,49,55,unconfirmed,no repeat acquired,,none
+3903,60,3,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.04408479858602833,none
+3696,56,56,unconfirmed,no repeat acquired,,none
+3701,56,61,unconfirmed,no repeat acquired,,none
+3785,58,15,unconfirmed,no repeat acquired,,none
+3104,47,49,unconfirmed,no repeat acquired,,none
+4086,62,56,unconfirmed,no repeat acquired,,none
+971,14,61,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.030281877539919018,none
+1561,24,1,unconfirmed,no repeat acquired,,none
+2762,42,32,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.034934940059494046,none
+1963,30,13,unconfirmed,no repeat acquired,,none
+1483,22,53,unconfirmed,no repeat acquired,,none
+4152,63,57,unconfirmed,no repeat acquired,,none
+3494,53,49,unconfirmed,no repeat acquired,,none
+4178,64,18,unconfirmed,no repeat acquired,,none
+67,1,2,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.023309014761308276,none
+2456,37,51,unconfirmed,no repeat acquired,,none
+1771,27,16,unconfirmed,no repeat acquired,,none
+60,0,60,unresolved,no independently validated selective control,0.07544253607935934,independent corroboration
+2833,43,38,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.04101945250695808,none
+3143,48,23,unconfirmed,no repeat acquired,,none
+1021,15,46,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.035400103351048214,none
+1527,23,32,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.04766830402555161,none
+3729,57,24,unconfirmed,no repeat acquired,,none
+1915,29,30,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.041998484399620326,none
+1613,24,53,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.050698600592330216,none
+2304,35,29,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.06146047279549913,none
+1361,20,61,unconfirmed,no repeat acquired,,none
+4046,62,16,unconfirmed,no repeat acquired,,none
+1825,28,5,unconfirmed,no repeat acquired,,none
+1432,22,2,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.04696777074341661,none
+2755,42,25,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.06510840634192669,none
+3503,53,58,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.0475894539698141,none
+2049,31,34,unconfirmed,no repeat acquired,,none
+2030,31,15,unconfirmed,no repeat acquired,,none
+4032,62,2,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.03514167497589552,none
+1680,25,55,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.03824794793098332,none
+3331,51,16,unconfirmed,no repeat acquired,,none
+1171,18,1,unconfirmed,no repeat acquired,,none
+1977,30,27,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.04576825696649762,none
+476,7,21,unconfirmed,no repeat acquired,,none
+1175,18,5,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.059084451417180425,none
+2121,32,41,unconfirmed,no repeat acquired,,none
+53,0,53,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.048796333339648904,none
+2792,42,62,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.055506318442060054,none
+4140,63,45,unconfirmed,no repeat acquired,,none
+3441,52,61,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.04365560110232914,none
+3184,48,64,unconfirmed,no repeat acquired,,none
+1027,15,52,unconfirmed,no repeat acquired,,none
+2742,42,12,unconfirmed,no repeat acquired,,none
+803,12,23,unconfirmed,no repeat acquired,,none
+1053,16,13,unconfirmed,no repeat acquired,,none
+1296,19,61,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.05077409334492746,none
+375,5,50,unconfirmed,no repeat acquired,,none
+3203,49,18,unconfirmed,no repeat acquired,,none
+2544,39,9,unconfirmed,no repeat acquired,,none
+3174,48,54,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.047094211012310684,none
+2272,34,62,unconfirmed,no repeat acquired,,none
+229,3,34,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.03887812189487073,none
+3794,58,24,unconfirmed,no repeat acquired,,none
+336,5,11,unconfirmed,no repeat acquired,,none
+510,7,55,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.034434172054916834,none
+185,2,55,unconfirmed,no repeat acquired,,none
+1668,25,43,unconfirmed,no repeat acquired,,none
+2547,39,12,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.05866524319088455,none
+2133,32,53,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.04179644722239065,none
+3414,52,34,unconfirmed,no repeat acquired,,none
+47,0,47,unconfirmed,no repeat acquired,,none
+1013,15,38,unconfirmed,no repeat acquired,,none
+928,14,18,unconfirmed,no repeat acquired,,none
+2671,41,6,unconfirmed,no repeat acquired,,none
+1630,25,5,unconfirmed,no repeat acquired,,none
+4156,63,61,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.06011417140631216,none
+4050,62,20,unconfirmed,no repeat acquired,,none
+2954,45,29,unconfirmed,no repeat acquired,,none
+793,12,13,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.0509382791353128,none
+3242,49,57,unconfirmed,no repeat acquired,,none
+1363,20,63,unconfirmed,no repeat acquired,,none
+1640,25,15,unconfirmed,no repeat acquired,,none
+1067,16,27,unconfirmed,no repeat acquired,,none
+1801,27,46,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.0237249419882392,none
+2370,36,30,unconfirmed,no repeat acquired,,none
+3626,55,51,unconfirmed,no repeat acquired,,none
+1162,17,57,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.02586583680347888,none
+1016,15,41,unconfirmed,no repeat acquired,,none
+778,11,63,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.03806808983558762,none
+1083,16,43,unconfirmed,no repeat acquired,,none
+2989,45,64,unconfirmed,no repeat acquired,,none
+463,7,8,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.05831842023475111,none
+2214,34,4,unconfirmed,no repeat acquired,,none
+574,8,54,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.03641430632588832,none
+4214,64,54,unconfirmed,no repeat acquired,,none
+3983,61,18,unconfirmed,no repeat acquired,,none
+2028,31,13,unconfirmed,no repeat acquired,,none
+676,10,26,unconfirmed,no repeat acquired,,none
+1951,30,1,unconfirmed,no repeat acquired,,none
+1762,27,7,unconfirmed,no repeat acquired,,none
+1506,23,11,unconfirmed,no repeat acquired,,none
+2056,31,41,unconfirmed,no repeat acquired,,none
+4129,63,34,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.03498974475068348,none
+387,5,62,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.022872161654431053,none
+2767,42,37,unconfirmed,no repeat acquired,,none
+1345,20,45,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.04372883537538382,none
+1523,23,28,unconfirmed,no repeat acquired,,none
+265,4,5,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.021310650021673278,none
+2498,38,28,unconfirmed,no repeat acquired,,none
+2487,38,17,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.045975321309904726,none
+1775,27,20,unconfirmed,no repeat acquired,,none
+257,3,62,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.02941545387740353,none
+3943,60,43,unconfirmed,no repeat acquired,,none
+693,10,43,unconfirmed,no repeat acquired,,none
+1412,21,47,unconfirmed,no repeat acquired,,none
+2769,42,39,not_confirmed,repeat score below cutoff; not evidence of physical absence,0.04722337601705677,none

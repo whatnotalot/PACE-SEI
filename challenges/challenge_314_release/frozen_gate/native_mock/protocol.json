@@ -1,0 +1,28 @@
+{
+  "preset": "heterogeneous_mock",
+  "scope": "native replay without labels; presumed nominal calibration may contain anomalies; deterministic repeatability is not real instrument noise",
+  "seed": 1200,
+  "shape": [
+    40,
+    40
+  ],
+  "reads": 496,
+  "reference": 128,
+  "noise_checks": 16,
+  "calibration": 176,
+  "evaluation": 176,
+  "noise_estimate_normalized": 0.0,
+  "threshold": 0.1205686374783977,
+  "states": {
+    "not_confirmed": 46,
+    "unconfirmed": 80,
+    "unresolved": 2
+  },
+  "source_sha256": {
+    "native_demo.py": "402981d1ed659b6a9d30278de841be7127e23281b9c840e70d142d8d787ac3d6",
+    "corroboration.py": "7ad3af4860da79aa9bca8dc0eceaae0349a494df441d7434cc3b9cb26e3cfea9",
+    "novelty_qc.py": "8b88c487a8acbe984ee88ef24def4342142575c5cca8cd9d14244a001ceaf3a2",
+    "calibrated_qc.py": "0355a65a69e870305aba23be43e0c3dd7060384e56b2bce5d42f4c842e2d7e35",
+    "mexpsimu_replay.py": "cbf2a54f4b45bfd8f2eed68d0b461193757e9e7bfb4622f91c0285a12f42ced2"
+  }
+}

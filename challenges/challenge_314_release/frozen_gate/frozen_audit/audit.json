@@ -1,0 +1,44 @@
+{
+  "mexpsimu": {
+    "rows": 1800,
+    "matched_conditions": 360,
+    "dataset_seed_pairs": 40,
+    "summary_rows": 180,
+    "summary_max_abs_diff": 8.673617379884035e-17,
+    "source_hash_checks": {
+      "spatial_qc.py": true,
+      "qc_v2.py": true,
+      "validate_spatial.py": true,
+      "novelty_qc.py": true,
+      "calibrated_qc.py": true,
+      "mexpsimu_replay.py": true
+    },
+    "source_hash_not_locally_checked": [],
+    "calibration_blocks": [
+      4
+    ],
+    "reference_reads_per_seed": 128,
+    "scout_and_repeat_per_arm": 176
+  },
+  "EELS": {
+    "rows": 1125,
+    "matched_conditions": 225,
+    "dataset_seed_pairs": 25,
+    "summary_rows": 225,
+    "summary_max_abs_diff": 9.71445146547012e-17,
+    "source_hash_checks": {
+      "merged_eels_replay.py": true,
+      "validate_spatial.py": true,
+      "spatial_qc.py": true
+    },
+    "source_hash_not_locally_checked": [
+      "dm4_reader.py"
+    ],
+    "calibration_blocks": [
+      1,
+      4
+    ],
+    "reference_reads_per_seed": 128,
+    "scout_and_repeat_per_arm": 176
+  }
+}
