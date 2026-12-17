@@ -1,0 +1,95 @@
+{
+  "scope": "mock or recorded backgrounds with injected perturbations, not physical novelty labels",
+  "mode": "eels",
+  "seeds": [
+    1500,
+    1501,
+    1502,
+    1503,
+    1504
+  ],
+  "noise": [
+    0.03,
+    0.08,
+    0.16
+  ],
+  "scenarios": [
+    "narrow",
+    "broad",
+    "ambiguous"
+  ],
+  "arms": [
+    "qc_active",
+    "qc_window"
+  ],
+  "scout": 128,
+  "repeat": 48,
+  "reference": 128,
+  "cal_blocks": "up to 4x128 disjoint positions",
+  "threshold_target_fpr": 0.02,
+  "calls": {
+    "eels_936": 14080,
+    "eels_945": 24160,
+    "eels_964": 24160,
+    "eels_1385": 24160,
+    "eels_1422": 24160
+  },
+  "metadata": {
+    "base_commit": "a41437e82d97b53624cdac984d2acaf1c9e2cb4f",
+    "dm4_reader_sha256": "1f734ea3f64dec118c8fe54a2261b1ec8e71c82fa9e4c06b08f3aa7cc788ca82",
+    "936": {
+      "sha256": "d8c5d23775397697be6a803c0924db3532090ba7ba105b0acfecf75802868942",
+      "shape": [
+        25,
+        18,
+        2048
+      ]
+    },
+    "945": {
+      "sha256": "c452ad0cada1948749a5b23cd38a4cf43721f4ed96e12af459787646692847bd",
+      "shape": [
+        24,
+        32,
+        2048
+      ]
+    },
+    "964": {
+      "sha256": "8ef6f74834afec04b131dbfc3da0f685d9596b78e5a488b78d5995338e381464",
+      "shape": [
+        46,
+        44,
+        2048
+      ]
+    },
+    "1385": {
+      "sha256": "99b17dfc0eea00746924f417d0ea5d83cea3d8fd7e0cfe7a4ebb7633f49b247e",
+      "shape": [
+        40,
+        40,
+        2048
+      ]
+    },
+    "1422": {
+      "sha256": "c62f0616911709e27404789008c15d7aa0222af7252b7d1b1cc4cf1f7dc9abc0",
+      "shape": [
+        29,
+        48,
+        2048
+      ]
+    }
+  },
+  "source_sha256": {
+    "audit_window.py": "1fdda2e414f91ba1a500cda56942c738f3e444bb7e90b0330d3d72dec1671ddf",
+    "calibrated_qc.py": "0355a65a69e870305aba23be43e0c3dd7060384e56b2bce5d42f4c842e2d7e35",
+    "compare_window.py": "b6ff12bd645e2051936931a61fe272a89c10554b2632424aa17334497a0b5d3d",
+    "compare_window_pilot.py": "80d53ca2c435ee3966abe44ba90db6aa10c7fd5c8adb499e3d5e57c445df90d0",
+    "mexpsimu_replay.py": "cbf2a54f4b45bfd8f2eed68d0b461193757e9e7bfb4622f91c0285a12f42ced2",
+    "novelty_qc.py": "8b88c487a8acbe984ee88ef24def4342142575c5cca8cd9d14244a001ceaf3a2",
+    "qc_v2.py": "e26eb47eae6d440aa3b898a7a6e99181a4a4f1c42ca7127a0883de6c138abb1c",
+    "spatial_qc.py": "b4bd9d703c5ba03233c46b36235bb34064617a0d6fce20ba4dc417cf77208f60",
+    "validate_spatial.py": "86435a6529a5c050f036ed7d82a145718c3958d1400c2ee86ca3319a5460cfdc",
+    "window_qc.py": "8a98e8082f80a80d9e9a63d441f0689f5f00a14d4dc6412e028fa6fee23b800d",
+    "window_qc_pilot.py": "bfdadb80022203d20fddc281ed7a68a5208e5024dbf6a6f7223f45ec381c611a"
+  },
+  "seconds": 34.330304861068726
+}

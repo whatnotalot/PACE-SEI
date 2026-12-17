@@ -1,0 +1,44 @@
+{
+  "scope": "mexpsimu recorded background with synthetic perturbations, not physical labels",
+  "base_commit": "0bf5025e5dbd7c2f0ca4aca169ef03de4acfe166",
+  "seeds": [
+    920,
+    921,
+    922,
+    923,
+    924,
+    925,
+    926,
+    927,
+    928,
+    929
+  ],
+  "noise": [
+    0.03,
+    0.08,
+    0.16
+  ],
+  "calls": {
+    "PTO_BEPS_1d3um": 78560,
+    "PTO_BEPS_1d7um": 78560,
+    "PTO_BEPS_3um": 78560,
+    "artificial_defect_cAFM": 78560
+  },
+  "failures": [],
+  "reference_per_seed": 128,
+  "calibration_blocks": "up to 4 x 128, spatially disjoint within seed",
+  "scout": 128,
+  "repeat": 48,
+  "threshold_target_fpr": 0.02,
+  "scenarios": "narrow, broad shifted artifact, ambiguous identical injection distributions; stress cases share test positions; across seeds same recorded specimen can overlap",
+  "mexpsimu_version": "0.1.1",
+  "source_sha256": {
+    "spatial_qc.py": "b4bd9d703c5ba03233c46b36235bb34064617a0d6fce20ba4dc417cf77208f60",
+    "qc_v2.py": "e26eb47eae6d440aa3b898a7a6e99181a4a4f1c42ca7127a0883de6c138abb1c",
+    "validate_spatial.py": "86435a6529a5c050f036ed7d82a145718c3958d1400c2ee86ca3319a5460cfdc",
+    "novelty_qc.py": "8b88c487a8acbe984ee88ef24def4342142575c5cca8cd9d14244a001ceaf3a2",
+    "calibrated_qc.py": "0355a65a69e870305aba23be43e0c3dd7060384e56b2bce5d42f4c842e2d7e35",
+    "mexpsimu_replay.py": "cbf2a54f4b45bfd8f2eed68d0b461193757e9e7bfb4622f91c0285a12f42ced2"
+  },
+  "seconds": 77.6459436416626
+}

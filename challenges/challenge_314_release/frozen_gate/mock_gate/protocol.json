@@ -1,0 +1,81 @@
+{
+  "scope": "mock or recorded background with artificial indistinguishable broad injection distributions; selective control is simulated, not simulator capability or physical truth",
+  "mode": "mock",
+  "seeds": [
+    1100,
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106,
+    1107,
+    1108,
+    1109,
+    1110,
+    1111,
+    1112,
+    1113,
+    1114,
+    1115,
+    1116,
+    1117,
+    1118,
+    1119,
+    1120,
+    1121,
+    1122,
+    1123,
+    1124,
+    1125,
+    1126,
+    1127,
+    1128,
+    1129
+  ],
+  "noise": [
+    0.03,
+    0.08,
+    0.16
+  ],
+  "scenarios": {
+    "selective": [
+      0.0,
+      1.0,
+      true
+    ],
+    "partial": [
+      0.5,
+      1.0,
+      false
+    ],
+    "no_effect": [
+      1.0,
+      1.0,
+      false
+    ],
+    "confounded": [
+      0.0,
+      0.5,
+      false
+    ]
+  },
+  "logical_reads_per_arm": 224,
+  "reference_reads": 128,
+  "calibration": "1 or 4 disjoint blocks of 224 per noise; target pair FPR .02, contrast quantile .95; no test fitting",
+  "calls": {
+    "heterogeneous_mock": 117600
+  },
+  "metadata": {},
+  "source_sha256": {
+    "validate_gate.py": "2fc9abb070831a5eddeb90f69db572f3803cf7960e3226ba9803b2eecbe05675",
+    "corroboration.py": "7ad3af4860da79aa9bca8dc0eceaae0349a494df441d7434cc3b9cb26e3cfea9",
+    "novelty_qc.py": "8b88c487a8acbe984ee88ef24def4342142575c5cca8cd9d14244a001ceaf3a2",
+    "calibrated_qc.py": "0355a65a69e870305aba23be43e0c3dd7060384e56b2bce5d42f4c842e2d7e35",
+    "mexpsimu_replay.py": "cbf2a54f4b45bfd8f2eed68d0b461193757e9e7bfb4622f91c0285a12f42ced2",
+    "validate_spatial.py": "86435a6529a5c050f036ed7d82a145718c3958d1400c2ee86ca3319a5460cfdc",
+    "qc_v2.py": "e26eb47eae6d440aa3b898a7a6e99181a4a4f1c42ca7127a0883de6c138abb1c",
+    "spatial_qc.py": "b4bd9d703c5ba03233c46b36235bb34064617a0d6fce20ba4dc417cf77208f60"
+  },
+  "seconds": 7.85692834854126
+}

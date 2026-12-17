@@ -1,0 +1,100 @@
+{
+  "scope": "merged DM4 reader, signed binned recorded background, injected synthetic labels; normalized intensity noise, not calibrated dose or physical truth",
+  "commit": "0bf5025e5dbd7c2f0ca4aca169ef03de4acfe166",
+  "seeds": [
+    940,
+    941,
+    942,
+    943,
+    944
+  ],
+  "noise": [
+    0.03,
+    0.08,
+    0.16
+  ],
+  "datasets": [
+    {
+      "id": "936",
+      "shape": [
+        25,
+        18,
+        2048
+      ],
+      "bands": 128,
+      "energy_eV_range": [
+        274.00000408291817,
+        376.350005608052
+      ],
+      "data_sha256": "d8c5d23775397697be6a803c0924db3532090ba7ba105b0acfecf75802868942",
+      "array_replay_reads": 22720
+    },
+    {
+      "id": "945",
+      "shape": [
+        24,
+        32,
+        2048
+      ],
+      "bands": 128,
+      "energy_eV_range": [
+        234.0,
+        745.75
+      ],
+      "data_sha256": "c452ad0cada1948749a5b23cd38a4cf43721f4ed96e12af459787646692847bd",
+      "array_replay_reads": 39280
+    },
+    {
+      "id": "964",
+      "shape": [
+        46,
+        44,
+        2048
+      ],
+      "bands": 128,
+      "energy_eV_range": [
+        234.0,
+        745.75
+      ],
+      "data_sha256": "8ef6f74834afec04b131dbfc3da0f685d9596b78e5a488b78d5995338e381464",
+      "array_replay_reads": 39280
+    },
+    {
+      "id": "1385",
+      "shape": [
+        40,
+        40,
+        2048
+      ],
+      "bands": 128,
+      "energy_eV_range": [
+        234.0,
+        745.75
+      ],
+      "data_sha256": "99b17dfc0eea00746924f417d0ea5d83cea3d8fd7e0cfe7a4ebb7633f49b247e",
+      "array_replay_reads": 39280
+    },
+    {
+      "id": "1422",
+      "shape": [
+        29,
+        48,
+        2048
+      ],
+      "bands": 128,
+      "energy_eV_range": [
+        234.0,
+        745.75
+      ],
+      "data_sha256": "c62f0616911709e27404789008c15d7aa0222af7252b7d1b1cc4cf1f7dc9abc0",
+      "array_replay_reads": 39280
+    }
+  ],
+  "source_sha256": {
+    "merged_eels_replay.py": "88a827b69b15fa836fd3db0c2dd7708e32186765cc33dd7875d5b8590ec488dc",
+    "validate_spatial.py": "86435a6529a5c050f036ed7d82a145718c3958d1400c2ee86ca3319a5460cfdc",
+    "spatial_qc.py": "b4bd9d703c5ba03233c46b36235bb34064617a0d6fce20ba4dc417cf77208f60",
+    "dm4_reader.py": "1f734ea3f64dec118c8fe54a2261b1ec8e71c82fa9e4c06b08f3aa7cc788ca82"
+  },
+  "seconds": 38.6250946521759
+}

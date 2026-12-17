@@ -1,0 +1,11 @@
+test_bad_input (__main__.GateTests.test_bad_input) ... ok
+test_no_control_abstains (__main__.GateTests.test_no_control_abstains) ... ok
+test_nonrepeatable (__main__.GateTests.test_nonrepeatable) ... ok
+test_selective_response (__main__.GateTests.test_selective_response) ... ok
+test_unvalidated_control_abstains (__main__.GateTests.test_unvalidated_control_abstains) ... ok
+test_valid_control_preserves (__main__.GateTests.test_valid_control_preserves) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.026s
+
+OK
