@@ -4,6 +4,17 @@
 
 ---
 
+## Repository & Challenge Map
+
+| Track / Module | Location / Repository | Lead & PR / Notes |
+| :--- | :--- | :--- |
+| **Core 3-Way `PACE-SEI`** | `src/`, `plugins/edmore/`, `scripts/` | Pure-Python cryo-STEM active EELS core (`pilot_snr_selector.py`, signed `PCA8`, FFT `CumulativeDoseGuard`, `EDMORE` plugins). |
+| **Challenge `1.27` (*Trust the Fill*)** | [`src/adaptive_dose/`](src/adaptive_dose/README.md) (`trust_the_fill.py`, `sparse_fill.py`, `fill_vs_tps.py`, `compare_tables.py`) | **Connor Vernachio** (PR `#2`): GP inpainting with per-pixel uncertainty on the 19 masked STEM images (`matern`, `empirical`, `auto`). |
+| **Challenge `3.14` Corroboration-Gate & Window-QC Study** | [`challenges/README.md`](challenges/README.md) (`challenges/challenge_314_release/`, `challenges/challenge_314_window_addendum/`) | **Mohamed Othman Ayari** (PR `#3`): Independent audited replay & corroboration-gate extension across 9 datasets *(component archive; internal draft PDFs/scripts inside `challenges/` are superseded as team submission documents by the unified 2-page technical summary and demo video)*. |
+| **Challenge `3.14` Unified `3-Gate` Engine (`mexpsimu`)** | [`whatnotalot/26SEISTEM`](https://github.com/whatnotalot/26SEISTEM) | **Prém Prabhakaran**: Stateless cross-modality 3-Gate Active QC (`BEPS`/`cAFM` + cryo-EELS) currently being audited alongside PR `#2`/`#3` prior to final integration. |
+
+---
+
 ## 1. Unified 3-Pillar Architecture
 
 | Pillar | Lead Contributor & Source Commit | Core Capabilities Integrated | Key Files |
