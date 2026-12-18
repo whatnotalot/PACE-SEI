@@ -7,7 +7,7 @@
 
 ## S1. Extended Benchmarks — Challenge 3.14 (*Active Novelty Discovery vs. Quality Control*, ORNL `mexpsimu`)
 
-To evaluate real-time outlier discrimination in **Challenge 3.14** across both the 4 official ORNL `mexpsimu` SPM presets (`PTO_BEPS_1d3um`, `PTO_BEPS_1d7um`, `PTO_BEPS_3um`, `artificial_defect_cAFM`) and 2 wrapped `STEM-Bank-26` cryo-SEI EELS cubes (`cryo_sei_id964`, `cryo_sei_id1385`), **Figures S1a–S1c** present the spatial behavior, scale-invariant physics plane, and real multi-instrument artifact spectra spanning 13 orders of magnitude (`10⁻⁹ A` to `10⁴ e⁻`):
+We evaluate real-time outlier discrimination for **Challenge 3.14** across all 6 `mexpsimu` datasets: the 4 official ORNL SPM presets (`PTO_BEPS_1d3um`, `PTO_BEPS_1d7um`, `PTO_BEPS_3um`, `artificial_defect_cAFM`) and 2 wrapped `STEM-Bank-26` cryo-SEI EELS cubes (`cryo_sei_id964`, `cryo_sei_id1385`). Below, **Figure S1a** maps spatial probe allocation and artifact rejection, **Figure S1b** plots the scale-invariant Gate 1 / Gate 3 decision plane, and **Figure S1c** displays real recorded spectra spanning 13 orders of magnitude (`10⁻⁹ A` to `10⁴ e⁻`).
 
 ![Challenge 3.14 Spatial Behavior Across SPM and Cryo-STEM EELS](figures/fig1_314_novelty_vs_qc_spatial_maps.png)  
 **Figure S1a (Challenge 3.14 Spatial Maps).** Seed-0 spatial behavior at `10%` probe budget on official Challenge `3.14` SPM (`artificial_defect_cAFM`, top) and Cryo-STEM EELS (`cryo_sei_id1385`, bottom). `Naive Outlier Chaser` chases transient glitches and read-noise spikes, whereas `PACE-SEI 3-Gate` rejects artifacts online (red) and targets true physical defect/SEI boundaries (green).

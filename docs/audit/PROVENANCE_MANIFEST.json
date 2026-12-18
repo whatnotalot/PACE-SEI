@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T04:37:30.952060+00:00",
+  "generated_at_utc": "2026-12-18T04:45:10.144619+00:00",
   "package_root": "PACE-SEI_final_synthesis",
   "source_commits": {
     "prem_main": "3e03384 (+ local signed-PCA8 & read_noise_e edits)",
@@ -725,15 +725,15 @@
     },
     {
       "path": "docs/PACE_SEI_SUPPLEMENTARY_APPENDIX.pdf",
-      "bytes": 1659904,
-      "sha256": "d3bd057b51f953ad1d57055f5d9ff500dab46a6e642eb6c10dd78acd4385ab92",
+      "bytes": 1629355,
+      "sha256": "eb5d642f7357f05be9cda3b457729e2eede6cca87c1cbf519f9610fb2dda610b",
       "origin": "synthesized_3way",
       "matched_source": null
     },
     {
       "path": "docs/SUPPLEMENTARY_APPENDIX.md",
-      "bytes": 4791,
-      "sha256": "93e5ae4003ffbaff92e804363478e5bc4959fdd21194e4681d433f53f24d571b",
+      "bytes": 4876,
+      "sha256": "d70b135be0590a9517dea616eb3cd4e870103deeeac9324656171187415ed282",
       "origin": "synthesized_3way",
       "matched_source": null
     },
