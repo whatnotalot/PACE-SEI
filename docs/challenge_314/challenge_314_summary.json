@@ -1,0 +1,73 @@
+{
+  "generated_at_utc": "2026-12-18T01:03:39.093436+00:00",
+  "elapsed_seconds": 39.51,
+  "challenge": "3.14 Active Novelty Discovery vs. Quality Control (mexpsimu)",
+  "datasets": [
+    "PTO_BEPS_1d3um",
+    "PTO_BEPS_1d7um",
+    "PTO_BEPS_3um",
+    "artificial_defect_cAFM",
+    "cryo_sei_id964",
+    "cryo_sei_id1385"
+  ],
+  "policies": [
+    "uniform_random",
+    "naive_chaser",
+    "single_spectrum_qc",
+    "pace_sei_3gate"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "budget_frac": 0.1,
+  "all_guard_compliant": true,
+  "scope_note": "Simulated QC artifacts injected over recorded mexpsimu SPM cubes and STEM-Bank-26 .dm4 EELS cubes; 0.5*Dc guard limits are model-only bounds.",
+  "aggregate_by_policy": {
+    "uniform_random": {
+      "all_6_f1": 0.3073,
+      "all_6_precision_pct": 21.42,
+      "all_6_outlier_art_rej_pct": 0.0,
+      "all_6_wasted_probe_pct": 0.0,
+      "all_6_discovery_recall_pct": 5.98,
+      "spm_f1": 0.3052,
+      "spm_wasted_pct": 0.0,
+      "stem_f1": 0.3115,
+      "stem_wasted_pct": 0.0
+    },
+    "naive_chaser": {
+      "all_6_f1": 0.4732,
+      "all_6_precision_pct": 38.71,
+      "all_6_outlier_art_rej_pct": 0.0,
+      "all_6_wasted_probe_pct": 22.42,
+      "all_6_discovery_recall_pct": 13.29,
+      "spm_f1": 0.4476,
+      "spm_wasted_pct": 22.79,
+      "stem_f1": 0.5244,
+      "stem_wasted_pct": 21.7
+    },
+    "single_spectrum_qc": {
+      "all_6_f1": 0.5226,
+      "all_6_precision_pct": 46.75,
+      "all_6_outlier_art_rej_pct": 51.39,
+      "all_6_wasted_probe_pct": 17.03,
+      "all_6_discovery_recall_pct": 13.98,
+      "spm_f1": 0.4906,
+      "spm_wasted_pct": 17.05,
+      "stem_f1": 0.5867,
+      "stem_wasted_pct": 16.98
+    },
+    "pace_sei_3gate": {
+      "all_6_f1": 0.5422,
+      "all_6_precision_pct": 60.47,
+      "all_6_outlier_art_rej_pct": 87.72,
+      "all_6_wasted_probe_pct": 6.59,
+      "all_6_discovery_recall_pct": 14.3,
+      "spm_f1": 0.5079,
+      "spm_wasted_pct": 6.38,
+      "stem_f1": 0.6109,
+      "stem_wasted_pct": 7.04
+    }
+  }
+}

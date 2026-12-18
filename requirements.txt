@@ -5,3 +5,5 @@ matplotlib>=3.8
 rosettasciio>=0.5
 threadpoolctl>=3.2
 scikit-image>=0.22
+mexpsimu>=0.1.1
+

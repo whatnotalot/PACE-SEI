@@ -21,8 +21,12 @@ T95 = {20: 2.093, 10: 2.262}          # t value for a 95 % interval with 20 or 1
 
 
 def sweep(steering):
+    mid_dirs = sorted(ROOT.glob("repeats20mid_*"))
+    full_dirs = sorted(ROOT.glob("repeats20_*"))
+    if not mid_dirs or not full_dirs:
+        raise SystemExit("Missing results/repeats20_* or results/repeats20mid_* sweep folders; run focus_sweep.py first.")
     rows = {}
-    for folder in (sorted(ROOT.glob("repeats20mid_*"))[-1], sorted(ROOT.glob("repeats20_*"))[-1]):
+    for folder in (mid_dirs[-1], full_dirs[-1]):
         for f in (folder / steering).glob("replay_*.json"):
             for r in json.loads(f.read_text()):
                 rows[int(r["read"]), r["cube"], r["arm"], round(100 * r["dwell"])] = r
@@ -31,6 +35,8 @@ def sweep(steering):
 
 def collect():
     """{(case, read): (label, {(cube, dose): [runs in % for each method]})}"""
+    if not (OUT / "results.json").exists():
+        raise SystemExit(f"Missing {OUT / 'results.json'}; run sparse_fill.py first.")
     sparse = {(r["cube"], r["read"], r["method"], int(r["dose_pct"])): r
               for r in json.loads((OUT / "results.json").read_text()) if r["fill"] == "gp fill"}
     out = {}

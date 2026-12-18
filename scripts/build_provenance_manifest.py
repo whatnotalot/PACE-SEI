@@ -14,7 +14,7 @@ PREM_ROOT = WS / "ideas" / "05a-cryo-stem-battery-sei"
 CONNOR_ROOT = WS / "team_repos" / "connor" / "20261217_v1_CV-Mick-Hack-26_1ac580c"
 MOHA_ROOT = WS / "team_repos" / "moha" / "20261217_v2_pace-sei-final-research_6aa0d48"
 
-IGNORE_PREFIXES = (".git/", ".venv/", "results/", "data/train/", "data/held_out/")
+IGNORE_PREFIXES = (".git/", ".venv/", "results/", "data/train/", "data/held_out/", "data/mexpsimu_presets/")
 IGNORE_NAMES = {".DS_Store", "PROVENANCE_MANIFEST.json"}
 
 

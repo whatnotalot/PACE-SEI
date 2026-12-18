@@ -37,7 +37,7 @@ sys.path.insert(0, str(HERE))
 
 import gp  # noqa: E402
 
-DATA = Path.home() / "OneDrive" / "Desktop" / "Hackathon" / "stem_masked"
+DATA = HERE.parents[1] / "data" / "stem_masked"
 ROOT = HERE.parents[1] / "results" / "trust_the_fill"
 TILE, MARGIN, NEAR = 32, 20, 1000
 CROP = 36
@@ -244,6 +244,10 @@ def score(truth, filled, std, targets):
 
 def run(folder, which):
     folder = Path(folder)
+    if not (folder / "stem.npz").exists() or not (folder / "stem_manifest.json").exists():
+        raise SystemExit(
+            f"Missing stem.npz / stem_manifest.json in {folder}; pass the Challenge 1.27 stem_masked folder as argument 2."
+        )
     d = np.load(folder / "stem.npz")
     manifest = json.loads((folder / "stem_manifest.json").read_text())
     rng = np.random.default_rng(0)

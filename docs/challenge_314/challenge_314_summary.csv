@@ -1,0 +1,25 @@
+dataset,modality,policy,n_seeds,novelty_f1_mean,novelty_precision_pct,novelty_encounter_recall_pct,discovery_recall_pct,outlier_artifact_rejection_pct,wasted_probe_pct,safety_cap_type,max_visits_per_pixel,max_guard_upper_e_a2,guard_compliant_all
+PTO_BEPS_1d3um,SPM (BEPS / cAFM),uniform_random,3,0.374,27.45,62.29,6.17,0.0,0.0,spm_single_visit_cap,1,,True
+PTO_BEPS_1d3um,SPM (BEPS / cAFM),naive_chaser,3,0.4714,47.0,48.46,10.89,0.0,14.61,spm_single_visit_cap,1,,True
+PTO_BEPS_1d3um,SPM (BEPS / cAFM),single_spectrum_qc,3,0.4721,53.44,44.76,9.84,43.35,10.35,spm_single_visit_cap,1,,True
+PTO_BEPS_1d3um,SPM (BEPS / cAFM),pace_sei_3gate,3,0.5269,93.45,41.53,10.5,93.89,0.63,spm_single_visit_cap,1,,True
+PTO_BEPS_1d7um,SPM (BEPS / cAFM),uniform_random,3,0.3203,20.18,77.63,7.76,0.0,0.0,spm_single_visit_cap,1,,True
+PTO_BEPS_1d7um,SPM (BEPS / cAFM),naive_chaser,3,0.4943,34.12,90.25,19.65,0.0,27.67,spm_single_visit_cap,1,,True
+PTO_BEPS_1d7um,SPM (BEPS / cAFM),single_spectrum_qc,3,0.5451,39.74,87.92,20.21,46.56,22.37,spm_single_visit_cap,1,,True
+PTO_BEPS_1d7um,SPM (BEPS / cAFM),pace_sei_3gate,3,0.5751,43.19,86.47,22.0,61.32,13.93,spm_single_visit_cap,1,,True
+PTO_BEPS_3um,SPM (BEPS / cAFM),uniform_random,3,0.2906,24.0,38.29,3.47,0.0,0.0,spm_single_visit_cap,1,,True
+PTO_BEPS_3um,SPM (BEPS / cAFM),naive_chaser,3,0.4065,37.34,44.73,7.21,0.0,19.0,spm_single_visit_cap,1,,True
+PTO_BEPS_3um,SPM (BEPS / cAFM),single_spectrum_qc,3,0.5058,57.2,45.95,8.39,58.53,9.77,spm_single_visit_cap,1,,True
+PTO_BEPS_3um,SPM (BEPS / cAFM),pace_sei_3gate,3,0.5668,82.8,44.0,8.95,95.98,1.87,spm_single_visit_cap,1,,True
+artificial_defect_cAFM,SPM (BEPS / cAFM),uniform_random,3,0.2359,15.11,54.36,4.47,0.0,0.0,spm_single_visit_cap,1,,True
+artificial_defect_cAFM,SPM (BEPS / cAFM),naive_chaser,3,0.4184,29.16,76.2,12.98,0.0,29.87,spm_single_visit_cap,1,,True
+artificial_defect_cAFM,SPM (BEPS / cAFM),single_spectrum_qc,3,0.4395,31.81,73.43,12.53,46.52,25.73,spm_single_visit_cap,1,,True
+artificial_defect_cAFM,SPM (BEPS / cAFM),pace_sei_3gate,3,0.3627,29.62,46.8,10.07,80.56,9.07,spm_single_visit_cap,1,,True
+cryo_sei_id964,Cryo-STEM EELS,uniform_random,3,0.2775,18.02,63.2,6.39,0.0,0.0,electron_fluence_guard_0.5Dc,1,8.1664,True
+cryo_sei_id964,Cryo-STEM EELS,naive_chaser,3,0.5229,38.58,81.83,17.22,0.0,27.56,electron_fluence_guard_0.5Dc,1,9.2266,True
+cryo_sei_id964,Cryo-STEM EELS,single_spectrum_qc,3,0.6007,47.25,82.64,19.72,56.58,20.63,electron_fluence_guard_0.5Dc,1,9.4526,True
+cryo_sei_id964,Cryo-STEM EELS,pace_sei_3gate,3,0.6633,56.79,79.91,21.11,94.59,9.9,electron_fluence_guard_0.5Dc,1,10.6218,True
+cryo_sei_id1385,Cryo-STEM EELS,uniform_random,3,0.3456,23.74,66.99,7.64,0.0,0.0,electron_fluence_guard_0.5Dc,1,8.3412,True
+cryo_sei_id1385,Cryo-STEM EELS,naive_chaser,3,0.5258,46.06,61.89,11.81,0.0,15.83,electron_fluence_guard_0.5Dc,1,9.1421,True
+cryo_sei_id1385,Cryo-STEM EELS,single_spectrum_qc,3,0.5726,51.07,65.48,13.19,56.82,13.33,electron_fluence_guard_0.5Dc,1,9.1652,True
+cryo_sei_id1385,Cryo-STEM EELS,pace_sei_3gate,3,0.5586,56.98,56.88,13.2,100.0,4.17,electron_fluence_guard_0.5Dc,1,9.6037,True

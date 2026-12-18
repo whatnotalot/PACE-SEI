@@ -9,9 +9,9 @@
 | Track / Module | Location / Repository | Lead & PR / Notes |
 | :--- | :--- | :--- |
 | **Core 3-Way `PACE-SEI`** | `src/`, `plugins/edmore/`, `scripts/` | Pure-Python cryo-STEM active EELS core (`pilot_snr_selector.py`, signed `PCA8`, FFT `CumulativeDoseGuard`, `EDMORE` plugins). |
-| **Challenge `1.27` (*Trust the Fill*)** | [`src/adaptive_dose/`](src/adaptive_dose/README.md) (`trust_the_fill.py`, `sparse_fill.py`, `fill_vs_tps.py`, `compare_tables.py`) | **Connor Vernachio** (PR `#2`): GP inpainting with per-pixel uncertainty on the 19 masked STEM images (`matern`, `empirical`, `auto`). |
-| **Challenge `3.14` Corroboration-Gate & Window-QC Study** | [`challenges/README.md`](challenges/README.md) (`challenges/challenge_314_release/`, `challenges/challenge_314_window_addendum/`) | **Mohamed Othman Ayari** (PR `#3`): Independent audited replay & corroboration-gate extension across 9 datasets *(component archive; internal draft PDFs/scripts inside `challenges/` are superseded as team submission documents by the unified 2-page technical summary and demo video)*. |
-| **Challenge `3.14` Unified `3-Gate` Engine (`mexpsimu`)** | [`whatnotalot/26SEISTEM`](https://github.com/whatnotalot/26SEISTEM) | **Prém Prabhakaran**: Stateless cross-modality 3-Gate Active QC (`BEPS`/`cAFM` + cryo-EELS) currently being audited alongside PR `#2`/`#3` prior to final integration. |
+| **Challenge `1.27` (*Trust the Fill*)** | [`src/adaptive_dose/`](src/adaptive_dose/README.md) (`trust_the_fill.py`, `sparse_fill.py`, `fill_vs_tps.py`, `compare_tables.py`) | **Connor Vernachio** (PR `#2`): GP inpainting with per-pixel uncertainty (`matern`, `empirical`, `auto`) — optional Challenge `1.27` transfer module requiring the Miro `stem_masked` dataset. |
+| **Challenge `3.14` Unified `3-Gate` Engine (`mexpsimu`)** | [`src/mexpsimu_adapter.py`](src/mexpsimu_adapter.py), [`src/novelty_qc_engine.py`](src/novelty_qc_engine.py), [`scripts/run_challenge_314_mexpsimu.py`](scripts/run_challenge_314_mexpsimu.py), [`docs/challenge_314/`](docs/challenge_314/challenge_314_summary.json) | **Prém Prabhakaran** (mirrored at [`whatnotalot/26SEISTEM`](https://github.com/whatnotalot/26SEISTEM)): **Primary Challenge `3.14` active-loop implementation** — stateless cross-modality 3-Gate Active QC (`BEPS`/`cAFM` + cryo-EELS). |
+| **Challenge `3.14` Corroboration-Gate & Window-QC Study** | [`challenges/README.md`](challenges/README.md) (`challenges/challenge_314_release/`, `challenges/challenge_314_window_addendum/`) | **Mohamed Othman Ayari** (PR `#3`): **Audited companion stress-test & alternative spectral-window scorer** (`WindowQC` + fail-closed `corroboration.py` persistent-artifact study across 9 datasets; internal draft PDFs/scripts inside `challenges/` are superseded as team submission documents by the unified 2-page technical summary and demo video). |
 
 ---
 
@@ -40,6 +40,10 @@ python scripts/verify_3way_synthesis.py
 # 4. Run full unified vs. Moha v2 crossed benchmark + generate docs figures
 python scripts/run_unified_benchmark_and_compare.py
 python scripts/plot_unified_benchmark_figures.py
+
+# 5. Run Challenge 3.14 (mexpsimu) Active Novelty vs. QC suite + generate 3.14 figures
+python scripts/run_challenge_314_mexpsimu.py
+python scripts/plot_challenge_314_figures.py
 ```
 
 See **[plugins/edmore/SKILL.md](plugins/edmore/SKILL.md)** for `EDMORE` workbench deployment and **[docs/audit/AUDIT_TRAIL.md](docs/audit/AUDIT_TRAIL.md)** for the complete paper-grade provenance and claim-boundary dossier.
@@ -76,7 +80,24 @@ Machine-readable tables and summary JSON are archived in [`docs/benchmarks/`](do
 
 ---
 
-## 5. Official Authors (`PACE-SEI`)
+## 5. Challenge 3.14 — Active Novelty Discovery vs. Quality Control (`mexpsimu`)
+
+Extends the clean 3-way `PACE-SEI` engine into **Challenge 3.14** via [`src/mexpsimu_adapter.py`](src/mexpsimu_adapter.py) and [`src/novelty_qc_engine.py`](src/novelty_qc_engine.py), running one unified 3-gate active pipeline (`Gate 1`: scale-invariant $f_{\mathrm{hf}}$ read-noise & impulse-spike physics; `Gate 2`: `CumulativeDoseGuard` local fluence cap; `Gate 3`: survey-guided active 1-neighbor spatial coherence) across all 4 official `mexpsimu` SPM presets (`PTO_BEPS_1d3um`, `PTO_BEPS_1d7um`, `PTO_BEPS_3um`, `artificial_defect_cAFM`) and real `STEM-Bank-26` cryo-SEI EELS cubes (`cryo_sei_id964`, `cryo_sei_id1385`) wrapped as `mexpsimu` `.npz` presets (`10%` probe budget, seeds `0–2`):
+
+- **Cross-Modality Precision & Artifact Rejection (`6` datasets × `3` seeds):** `PACE-SEI 3-Gate` improves mean Precision from `38.7%` (`naive_chaser`) and `46.8%` (`single_spectrum_qc`) to **`60.5%`** (**`0.542` mean F1**, **`87.7%` flagged-artifact rejection**; up to **`100.0%`** on `cryo_sei_id1385` and `96.0%` on `PTO_BEPS_3um`), while cutting wasted refinement probes by **`3.4×`** (**`6.59%`** vs. `22.42%` naive and `17.03%` single-spectrum QC). Enforces strict modality-specific safety caps: single-visit tip-wear cap (`max_visits_per_pixel = 1`) on SPM presets and `CumulativeDoseGuard` (`≤ 10.62 <= 14.05 e⁻/Å²` model cap) on STEM-EELS.
+- **Smooth Transient Discrimination:** Rejects **`74.7%`** of single-pixel smooth drift/charging transients that defeat single-spectrum filters (`0.5%` rejection without Gate 3).
+- **Companion Stress-Test & Window-QC Study (PR `#3`):** Mohamed Othman Ayari's audited companion archive under [`challenges/`](challenges/README.md) (`challenges/challenge_314_release/`, `challenges/challenge_314_window_addendum/`) benchmarks an alternative localized masked-window scorer (`WindowQC`) across 9 datasets and demonstrates via fail-closed `corroboration.py` why broad persistent single-pixel artifacts require spatial corroboration or explicit `unresolved` abstention pending an independent physical control.
+
+![Challenge 3.14 Spatial Behavior Across SPM & Cryo-STEM EELS](docs/figures/fig1_314_novelty_vs_qc_spatial_maps.png)
+![Challenge 3.14 Quantitative Benchmark Across All 6 Datasets](docs/figures/fig2_314_classification_and_efficiency.png)
+![Challenge 3.14 Cross-Modality Physics Diagnostics](docs/figures/fig3_314_cross_modality_generalization.png)
+![Real Recorded Spectra & Quality-Control Artifact Signatures](docs/figures/fig4_314_real_spectra_and_artifacts.png)
+
+Archive: [`docs/challenge_314/challenge_314_summary.csv`](docs/challenge_314/challenge_314_summary.csv) · [`challenge_314_summary.json`](docs/challenge_314/challenge_314_summary.json)
+
+---
+
+## 6. Official Authors (`PACE-SEI`)
 
 | Author | Affiliation | Profiles / Handles | ORCID |
 | :--- | :--- | :--- | :--- |
