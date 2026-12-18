@@ -1,6 +1,5 @@
 {
   "README.md": "53b7ef35daf0f4f2eec350534c1b5b45bae2d1c2aa6004069d1356744dd97f63",
-  "REVIEW_PROMPT.md": "9a40e6780c5f0b9a2fa6d4c065dcb853885a6c6d7ebc8f6931f340386b406d58",
   "audit.json": "acff4ecbc4e58d4e014d256df4bbfb04fcf24b90885c25751f1f6edc746d5d9c",
   "audit_evidence.py": "cefa57cf1ba5566448efecb22a4fb76cd113170fe442824d50c5b01b17bf2e17",
   "evidence/eels_results/protocol.json": "e38757cfbbf60c96f6824b43328b670e0cdd796bd1b4232c7cec3415e3e93277",

@@ -4,9 +4,8 @@
 
 ## Start here
 
-- `Challenge_314_Final_Summary.pdf`: updated two-page team-review summary. Supersedes the historical summary in `frozen_gate/`.
 - `FINAL_AUDIT.md`: evidence, limitations and disposition of the partial AI review.
-- `final_evidence/`: original new trial/summary/protocol files, native replay logs, truncated Claude review (unchanged).
+- `final_evidence/`: original new trial/summary/protocol files and native replay logs.
 - `final_gate_pooled.csv`: independently calculated pooled confusion counts and metrics.
 - `frozen_gate/`: original 45-file integrity-checked payload, including frozen 2,925-arm prior audit, source code, synthetic control experiments and earlier documentation. Its README, PDF and video are historical snapshots, not current submission documents.
 
