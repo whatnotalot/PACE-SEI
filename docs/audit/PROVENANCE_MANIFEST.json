@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T01:03:47.577068+00:00",
+  "generated_at_utc": "2026-12-18T01:11:48.624709+00:00",
   "package_root": "PACE-SEI_final_synthesis",
   "source_commits": {
     "prem_main": "3e03384 (+ local signed-PCA8 & read_noise_e edits)",
@@ -10,11 +10,11 @@
   },
   "file_counts_by_origin": {
     "prem_3e03384_working": 15,
-    "synthesized_3way": 143,
+    "synthesized_3way": 141,
     "moha_6aa0d48": 14,
     "connor_1ac580c": 40
   },
-  "total_files": 212,
+  "total_files": 210,
   "files": [
     {
       "path": ".gitignore",
@@ -32,15 +32,15 @@
     },
     {
       "path": "README.md",
-      "bytes": 13165,
-      "sha256": "74f16bbb1eaf95f8e75153ee07dd35e995c29fde70c430cbd470f5d87c5869f9",
+      "bytes": 13157,
+      "sha256": "5ec08c1c49cc9d4054dfe38cf6a7e25d4ce58b2a88b794ff6511a7aa8bc96d74",
       "origin": "synthesized_3way",
       "matched_source": null
     },
     {
       "path": "challenges/README.md",
-      "bytes": 1853,
-      "sha256": "73267e5eca6088fb5d627a31d08b1959163a8fb74b51943ea8a5d81a4b71b964",
+      "bytes": 1833,
+      "sha256": "33a3171d3bd89b7d3cba59fc1c5f475be0f2f11fd1e45453ffbf20952c184f0f",
       "origin": "synthesized_3way",
       "matched_source": null
     },
@@ -60,22 +60,15 @@
     },
     {
       "path": "challenges/challenge_314_release/README.md",
-      "bytes": 2860,
-      "sha256": "b8965375fd3e9fb627bab501981a4f38dca6ca9c36e522bd10e7537569749c1a",
+      "bytes": 2767,
+      "sha256": "74f23f32797727d8ffd5b7d35ffd0a18c25e4136fff9bddde0e98e4124351595",
       "origin": "synthesized_3way",
       "matched_source": null
     },
     {
       "path": "challenges/challenge_314_release/RELEASE_SHA256.json",
-      "bytes": 6957,
-      "sha256": "069bdff185bf4eb88c19086a7fddaefddc65cd7a5f0c0e8fec426e76cf700eff",
-      "origin": "synthesized_3way",
-      "matched_source": null
-    },
-    {
-      "path": "challenges/challenge_314_release/VIDEO_SCRIPT.md",
-      "bytes": 2076,
-      "sha256": "0bb241fa954c6b7c93211696956cdefd3bf85ca9959d8ae361fc773c8d41a531",
+      "bytes": 6767,
+      "sha256": "fa93a8469f69ac0b654cb179e1ea3f1be2b38ba6b63da746c65ee61559c15a6b",
       "origin": "synthesized_3way",
       "matched_source": null
     },
@@ -186,15 +179,8 @@
     },
     {
       "path": "challenges/challenge_314_release/frozen_gate/SHA256.json",
-      "bytes": 4538,
-      "sha256": "e50ff71a5f1460ce05a25e9adeed2ddd9ec0085d694fa375291b4ab99f59ba66",
-      "origin": "synthesized_3way",
-      "matched_source": null
-    },
-    {
-      "path": "challenges/challenge_314_release/frozen_gate/VIDEO_SCRIPT.md",
-      "bytes": 2051,
-      "sha256": "d9125b1278bc427bf7dc83c9820a7056092e5a0e05f9811cb96b6a4264ebd504",
+      "bytes": 4449,
+      "sha256": "5ada49bcefc23c1b04280bb655af201cdcbf1f332456c0db314200f808e508db",
       "origin": "synthesized_3way",
       "matched_source": null
     },

@@ -5,7 +5,6 @@
 ## Start here
 
 - `Challenge_314_Final_Summary.pdf`: updated two-page team-review summary. Supersedes the historical summary in `frozen_gate/`.
-- `VIDEO_SCRIPT.md`: updated narration for a challenge submission, subject to team approval.
 - `FINAL_AUDIT.md`: evidence, limitations and disposition of the partial AI review.
 - `final_evidence/`: original new trial/summary/protocol files, native replay logs, truncated Claude review (unchanged).
 - `final_gate_pooled.csv`: independently calculated pooled confusion counts and metrics.
