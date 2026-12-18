@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T01:19:09.630462+00:00",
+  "generated_at_utc": "2026-12-18T04:23:12.689603+00:00",
   "package_root": "PACE-SEI_final_synthesis",
   "source_commits": {
     "prem_main": "3e03384 (+ local signed-PCA8 & read_noise_e edits)",
@@ -10,11 +10,11 @@
   },
   "file_counts_by_origin": {
     "prem_3e03384_working": 15,
-    "synthesized_3way": 135,
+    "synthesized_3way": 138,
     "moha_6aa0d48": 14,
     "connor_1ac580c": 40
   },
-  "total_files": 204,
+  "total_files": 207,
   "files": [
     {
       "path": ".gitignore",
@@ -32,8 +32,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 13016,
-      "sha256": "1f936b30ecc0ec6c88af5397c6b9df1ecc904eec26f2711cc2aa3ff10b2e9652",
+      "bytes": 13376,
+      "sha256": "756a75ea1545a9ca66a73860056e57ac957025a8babe395417ee961ad5b9f669",
       "origin": "synthesized_3way",
       "matched_source": null
     },
@@ -724,6 +724,20 @@
       "matched_source": "ideas/05a-cryo-stem-battery-sei/data/material_catalog.csv"
     },
     {
+      "path": "docs/PACE_SEI_SUPPLEMENTARY_APPENDIX.pdf",
+      "bytes": 1659904,
+      "sha256": "d3bd057b51f953ad1d57055f5d9ff500dab46a6e642eb6c10dd78acd4385ab92",
+      "origin": "synthesized_3way",
+      "matched_source": null
+    },
+    {
+      "path": "docs/SUPPLEMENTARY_APPENDIX.md",
+      "bytes": 4786,
+      "sha256": "861d5d503edff79e366e809f0d187349878ee11e404b9139da89bbeac899f103",
+      "origin": "synthesized_3way",
+      "matched_source": null
+    },
+    {
       "path": "docs/audit/AUDIT_TRAIL.md",
       "bytes": 15373,
       "sha256": "7e567d9b72381ccb43962424963cc0b2f66ec5677e9da4dc2c9b8634f80ae295",
@@ -825,6 +839,13 @@
       "path": "docs/figures/fig4_dose_guard_and_chemical_fidelity.png",
       "bytes": 356448,
       "sha256": "90871c43f281df20030c825e7218bad824ecc05af34a9e6997cc3d354e96640e",
+      "origin": "synthesized_3way",
+      "matched_source": null
+    },
+    {
+      "path": "docs/figures/figS3_connor_gp_inpainting_and_edmore.png",
+      "bytes": 414688,
+      "sha256": "14dccc5f86164f16e259897aec9ff7948d135bd5b80c6fc00f8d11b5a0de15cb",
       "origin": "synthesized_3way",
       "matched_source": null
     },

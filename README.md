@@ -13,6 +13,8 @@
 | **Challenge `3.14` Unified `3-Gate` Engine (`mexpsimu`)** | [`src/mexpsimu_adapter.py`](src/mexpsimu_adapter.py), [`src/novelty_qc_engine.py`](src/novelty_qc_engine.py), [`scripts/run_challenge_314_mexpsimu.py`](scripts/run_challenge_314_mexpsimu.py), [`docs/challenge_314/`](docs/challenge_314/challenge_314_summary.json) | **Prém Prabhakaran** (mirrored at [`whatnotalot/26SEISTEM`](https://github.com/whatnotalot/26SEISTEM)): **Primary Challenge `3.14` active-loop implementation** — stateless cross-modality 3-Gate Active QC (`BEPS`/`cAFM` + cryo-EELS). |
 | **Challenge `3.14` Corroboration-Gate & Window-QC Study** | [`challenges/README.md`](challenges/README.md) (`challenges/challenge_314_release/`, `challenges/challenge_314_window_addendum/`) | **Mohamed Othman Ayari** (PR `#3`): **Audited companion stress-test & alternative spectral-window scorer** (`WindowQC` + fail-closed `corroboration.py` persistent-artifact study across 9 datasets). |
 
+> **Supplementary Information & Extended Benchmarks:** See [`docs/SUPPLEMENTARY_APPENDIX.md`](docs/SUPPLEMENTARY_APPENDIX.md) ([1-page PDF](docs/PACE_SEI_SUPPLEMENTARY_APPENDIX.pdf)) for extended Challenge `3.14` (`mexpsimu`) spatial/physics diagnostics and Connor Vernachio's Challenge `1.27` (*Trust the Fill* GP inpainting) + Pillar 2 `EDMORE` benchmarks.
+
 ---
 
 ## 1. Unified 3-Pillar Architecture
